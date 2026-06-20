@@ -1,0 +1,12 @@
+
+STUDENT REPORT
+==============
+
+Total Students: 4
+Average Age: 21.50
+
+Student List:
+- Harshil
+- Rahul
+- Priya
+- Amit
